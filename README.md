@@ -22,7 +22,7 @@ Input (3 × 128 × 128)
 
 ---
 ## Data
-Kaggle dataset - [text](https://www.kaggle.com/c/dogs-vs-cats)
+Kaggle dataset - [Dog vs Cats](https://www.kaggle.com/c/dogs-vs-cats)
 
 ## Installation
 
